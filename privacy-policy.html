@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wellnest — Privacy Policy</title>
+  <title>Salita — Privacy Policy</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f7f5f2; color: #1a1a1a; line-height: 1.7; padding: 0 16px 60px; }
@@ -31,32 +31,43 @@
 <body>
   <div class="container">
     <header>
-      <div class="logo">🌿</div>
+      <img src="salita-mark.svg" alt="" class="logo" style="height:40px;width:auto;display:block">
       <h1>Privacy Policy</h1>
-      <p class="meta">Wellnest &nbsp;·&nbsp; Last updated: December 16, 2026</p>
+      <p class="meta">Salita &nbsp;·&nbsp; Last updated: December 26, 2026</p>
     </header>
 
     <div class="highlight">
-      <p><strong>The short version:</strong> Wellnest works without an account, and then your wellness data stays on your phone. If you sign in, your logs are backed up to our database in Canada so you can restore them. That includes sleep, workouts, heart rate and steps imported from Apple Health. We never sell your data, use it for advertising, or share it with data brokers. You can delete your account and everything synced to it from inside the app. If you have an account, you choose whether your logs may be used, with your identity removed, to improve Wellnest (section 3).</p>
+      <p><strong>The short version:</strong> Salita works without an account, and then your wellness data stays on your phone. If you sign in, your logs are backed up to our database in Canada so you can restore them. That includes sleep, workouts, heart rate, mindful minutes and steps imported from Apple Health. We never sell your data, use it for advertising, or share it with data brokers. You can delete your account and everything synced to it from inside the app. Usage analytics are off unless you turn them on.</p>
     </div>
 
     <h2>1. Who We Are</h2>
-    <p>Wellnest is a personal wellness tracking app built and run by an independent developer based in Alberta, Canada. In this policy, "we" and "us" mean the developer of Wellnest. Contact: <a href="mailto:hellowellnestapp@gmail.com">hellowellnestapp@gmail.com</a>.</p>
+    <p>Salita (formerly called Wellnest) is a personal wellness tracking app built and run by an independent developer based in Alberta, Canada. In this policy, "we" and "us" mean the developer of Salita. Contact: <a href="mailto:hellowellnestapp@gmail.com">hellowellnestapp@gmail.com</a>.</p>
 
     <h2>2. What We Collect</h2>
 
     <h3>Information you enter</h3>
     <ul>
-      <li><strong>Wellness logs:</strong> food and drink entries (including caffeine and alcohol), water intake, fasting, workouts and sets, sleep, mood, stress, meditation, time in nature, rest days, weight, body measurements and weekly reflections.</li>
+      <li><strong>Wellness logs:</strong> food and drink entries (including caffeine and alcohol), water intake, fasting, workouts and sets, sleep, mood, stress, energy, meditation and other practices, gratitude entries, time in nature, rest days, weight, body measurements and weekly reflections.</li>
       <li><strong>Profile and goals:</strong> name, age, sex, pronouns, height, weight, units, calorie, protein, water, sleep and training goals, and other preferences you set in onboarding or Profile.</li>
       <li><strong>Progress photos:</strong> stored on your device only. They are never uploaded.</li>
     </ul>
 
     <h3>Apple Health (only if you allow it)</h3>
-    <p>With your permission, Wellnest <strong>reads</strong> sleep, heart rate, resting heart rate, heart rate variability (HRV), steps, active energy, workouts (with heart rate recorded during them), mindful minutes and time in daylight. It <strong>writes</strong> the workouts you complete in Wellnest back to Apple Health. See section 6 for how this data is handled.</p>
+    <p>With your permission, Salita <strong>reads</strong>:</p>
+    <ul>
+      <li>sleep</li>
+      <li>heart rate, resting heart rate, heart rate variability (HRV) and respiratory rate</li>
+      <li>VO2 max</li>
+      <li>steps, flights climbed, active energy and activity rings (including stand hours)</li>
+      <li>workouts, with the heart rate recorded during them</li>
+      <li>workout routes: the GPS path another app or your Apple Watch saved with an outdoor workout, used to draw the map in your workout details</li>
+      <li>mindful minutes and time in daylight</li>
+    </ul>
+    <p>It <strong>writes</strong> the workouts and mindful sessions you complete, the water you log, and the calories and nutrients of foods you log (protein, carbohydrates, fat, fibre and sodium). See section 6 for how this data is handled.</p>
+    <p>Salita does not track your location. Workout routes are the only location data it can see, and they are not uploaded.</p>
 
     <h3>Bluetooth heart rate monitors</h3>
-    <p>If you pair a heart rate strap, Wellnest reads live heart rate during workouts. Heart rate figures may be saved with the workout session.</p>
+    <p>If you pair a heart rate strap, Salita reads live heart rate during workouts. Heart rate figures may be saved with the workout session.</p>
 
     <h3>Account information</h3>
     <p>If you sign in with Apple or Google, we receive an account identifier and your email address. Your name is included if the provider shares it. With Sign in with Apple you can choose to hide your email, and Apple will give us a relay address instead.</p>
@@ -65,12 +76,13 @@
     <ul>
       <li><strong>Foods you submit</strong> are linked to your account while they are reviewed. Approved foods become visible to all users without your name or account details.</li>
       <li><strong>Corrections and food requests</strong> you send are stored without your account ID.</li>
+      <li><strong>Barcodes our database is missing:</strong> if you are signed in and scan one, we record the barcode and your region so we can add the product. The record does not include your account ID.</li>
     </ul>
 
     <h3>Diagnostics and analytics</h3>
     <ul>
-      <li><strong>Crash reports (Sentry):</strong> when the app crashes or hits an error, we receive a technical report: device model, iOS version, app version and what the app was doing. Reports aren't tied to your name or email.</li>
-      <li><strong>Usage analytics (PostHog):</strong> we record app events, such as "food logged" or "sleep logged", to see which features are used. Events never include your health values (no mood, stress, sleep hours, calories, weight or workout figures). When you are signed in, events are linked to your account's random ID, not your name or email. You can turn usage analytics off in Profile → Account → Share usage analytics.</li>
+      <li><strong>Crash and performance reports (Sentry):</strong> when the app crashes or hits an error, we receive a technical report: device model, iOS version, app version and what the app was doing. We also receive timing data, such as how long the app takes to start, from a sample of sessions. Reports aren't tied to your name or email.</li>
+      <li><strong>Usage analytics (PostHog), only if you turn them on:</strong> we record app events, such as "food logged" or "sleep logged", to see which features are used. Events never include your health values (no mood, stress, sleep hours, calories, weight or workout figures) or your goals or diet. Some events name the feature used, such as the type of activity or breathing exercise, or the meal a food was logged to. When you are signed in, events are linked to your account's random ID, not your name or email. We ask at the end of setup, and they are off unless you say yes. You can change this any time in Profile → Account → Share usage analytics.</li>
     </ul>
 
     <h2>3. How We Use It</h2>
@@ -83,16 +95,17 @@
     <p>We do not sell your data. We do not use it for advertising or marketing, and we do not share it with data brokers. We do not use your data for research. If that ever changes, we will ask for your permission in the app first, and nothing is included unless you say yes.</p>
 
     <h2>4. Where Your Data Is Stored</h2>
-    <p><strong>Without an account:</strong> your logs, profile and photos stay on your device. The only things that leave it are crash reports, usage analytics, food searches and barcode lookups (section 5).</p>
+    <p><strong>Without an account:</strong> your logs, profile and photos stay on your device. The only things that leave it are crash and performance reports, usage analytics if you turned them on, food searches and barcode lookups (section 5).</p>
     <p><strong>With an account:</strong> your logs and profile are synced to our database, hosted by Supabase in Canada (Montréal region). Synced data includes data imported from Apple Health that has become part of your logs:</p>
     <ul>
       <li>sleep records</li>
       <li>workouts, including average and maximum heart rate</li>
+      <li>mindful minutes sessions</li>
       <li>daily step counts</li>
       <li>daily sedentary time</li>
       <li>daily active energy (calories burned)</li>
     </ul>
-    <p>Progress photos are never synced. Other Apple Health readings (HRV, resting heart rate, mindful minutes and time in daylight) are used on your device and are not synced.</p>
+    <p>Progress photos are never synced. Other Apple Health readings (HRV, resting heart rate, respiratory rate, VO2 max, flights climbed, workout routes and time in daylight) are used on your device and are not synced.</p>
     <p>Data is encrypted in transit (TLS) and at rest by our hosting provider. Database access rules ensure only your own account can read your data.</p>
 
     <h2>5. Third-Party Services</h2>
@@ -100,8 +113,8 @@
       <tr><th>Service</th><th>What it receives</th><th>Location</th></tr>
       <tr><td><a href="https://supabase.com/privacy">Supabase</a></td><td>Account sign-in and your synced logs (our database provider)</td><td>Canada</td></tr>
       <tr><td>Sign in with Apple / Google</td><td>Used only to verify your identity. Apple and Google do not receive your wellness data from us.</td><td>—</td></tr>
-      <tr><td><a href="https://sentry.io/privacy/">Sentry</a></td><td>Crash and error reports</td><td>United States</td></tr>
-      <tr><td><a href="https://posthog.com/privacy">PostHog</a></td><td>Usage events (section 2)</td><td>United States</td></tr>
+      <tr><td><a href="https://sentry.io/privacy/">Sentry</a></td><td>Crash, error and performance reports</td><td>United States</td></tr>
+      <tr><td><a href="https://posthog.com/privacy">PostHog</a></td><td>Usage events, only if you turn them on (section 2)</td><td>United States</td></tr>
       <tr><td><a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a></td><td>Only the barcode number, when you scan a product we don't already have. No account information.</td><td>France</td></tr>
     </table>
     <p>Data processed in the United States is subject to US law and may be accessible to US authorities. These providers process data on our behalf and are not permitted to use it for their own purposes.</p>
@@ -109,16 +122,16 @@
 
     <h2>6. Apple Health (HealthKit)</h2>
     <ul>
-      <li>Apple Health data is used only to provide Wellnest's features: your scores, insights, trends and logs.</li>
+      <li>Apple Health data is used only to provide Salita's features: your scores, insights, trends and logs.</li>
       <li>If you are signed in, the Apple Health data listed in section 4 is backed up to our database in Canada along with your other logs. It is not stored in iCloud.</li>
       <li>We never use Apple Health data for advertising or marketing, and we never sell it or share it with data brokers. We never share it with any third party except our database provider (Supabase), which stores it for us.</li>
-      <li>You can stop access at any time in the iOS Health app → Sharing → Apps → Wellnest. Data that has already synced stays in your account until you delete it (section 7).</li>
+      <li>You can stop access at any time in the iOS Health app → Sharing → Apps → Salita. Data that has already synced stays in your account until you delete it (section 7).</li>
     </ul>
 
     <h2>7. Keeping, Exporting and Deleting Your Data</h2>
     <ul>
-      <li><strong>Export:</strong> Profile → Export data creates a copy of your logs (JSON) that you can save or share.</li>
-      <li><strong>Reset:</strong> Profile → Reset clears all Wellnest data from your device. It does not delete your cloud backup.</li>
+      <li><strong>Export:</strong> Profile → Export data creates a copy of your logs, profile and goals (JSON) that you can save or share. Progress photos are not included.</li>
+      <li><strong>Reset:</strong> Profile → Reset clears your logs and progress photos from your device. It keeps your profile, goals and settings, and it does not delete your cloud backup.</li>
       <li><strong>Delete account:</strong> Profile → Delete account permanently deletes your account and all of your synced data from our database straight away. Copies may remain in our hosting provider's routine backups for a short time before they are overwritten. Foods you submitted to the shared database stay, but they are no longer linked to you.</li>
       <li>If you uninstall without deleting your account, your cloud data is kept until you sign in and delete it, or until you email us to ask us to delete it.</li>
       <li>Crash reports and analytics events are kept for the retention period set by Sentry and PostHog. Email us to request their deletion.</li>
@@ -128,7 +141,7 @@
     <p>Depending on where you live (for example under Canada's PIPEDA, Alberta's PIPA or the EU/UK GDPR), you can ask to access, correct or delete your personal information, or withdraw consent. To do this, email <a href="mailto:hellowellnestapp@gmail.com">hellowellnestapp@gmail.com</a>. We will respond within 30 days. You can also complain to your local privacy regulator.</p>
 
     <h2>9. Children</h2>
-    <p>Wellnest is not directed at children under 13, and we do not knowingly collect their data. If you believe a child has given us data, contact us and we will delete it.</p>
+    <p>Salita is not directed at children under 13, and we do not knowingly collect their data. If you believe a child has given us data, contact us and we will delete it.</p>
 
     <h2>10. Changes to This Policy</h2>
     <p>If we change how your data is handled, we will update this page and its "Last updated" date. For significant changes, we will also show a notice in the app.</p>
@@ -138,7 +151,7 @@
 
     <footer>
       <nav class="links"><a href="index.html">Home</a><a href="support.html">Support</a><a href="terms.html">Terms of Use</a></nav>
-      <p style="margin-top:12px;font-size:13px;color:#888">© 2026 Wellnest</p>
+      <p style="margin-top:12px;font-size:13px;color:#888">© 2026 Salita</p>
     </footer>
   </div>
 </body>
